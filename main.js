@@ -23,6 +23,14 @@ const ICONS = {
 /* ========================================================= */
 (function () {
   const root = document.documentElement;
+  // 簡體中文頁（/zh-hans/）沿用 zh 的版面，只把程式裡的提示文字換成簡體
+  const HANS = root.getAttribute('lang') === 'zh-Hans';
+  const HANS_MAP = {
+    '聯絡我': '联络我', '關閉': '关闭', '上一張': '上一张', '下一張': '下一张', '放大檢視照片': '放大查看照片',
+    '依類型篩選作品': '按类型筛选作品', '全部作品：': '全部作品：', ' 件作品': ' 件作品', '【拍攝詢問】': '【拍摄咨询】',
+    '姓名／公司：': '姓名／公司：', '預計拍攝時間：': '预计拍摄时间：', '拍攝地點：': '拍摄地点：', '團隊人數：': '团队人数：', '已複製': '已复制',
+  };
+  const Z = (t) => (HANS && HANS_MAP[t]) || t;
 
   /* ---------- language ---------- */
   const TITLES = {
@@ -33,12 +41,14 @@ const ICONS = {
   function setLang(lang) {
     if (lang !== 'zh' && lang !== 'ja' && lang !== 'en') lang = 'zh';
     root.dataset.lang = lang;
-    root.lang = { zh: 'zh-Hant', ja: 'ja', en: 'en' }[lang];
-    document.title = TITLES[lang];
+    if (!HANS) {
+      root.lang = { zh: 'zh-Hant', ja: 'ja', en: 'en' }[lang];
+      document.title = TITLES[lang];
+    }
     const fabEl = document.getElementById('fab');
-    if (fabEl) fabEl.setAttribute('aria-label', { zh: '聯絡我', ja: 'お問い合わせ', en: 'Contact' }[lang]);
+    if (fabEl) fabEl.setAttribute('aria-label', { zh: Z('聯絡我'), ja: 'お問い合わせ', en: 'Contact' }[lang]);
     const L = {
-      zh: { close: '關閉', prev: '上一張', next: '下一張', dialog: '放大檢視照片' },
+      zh: { close: Z('關閉'), prev: Z('上一張'), next: Z('下一張'), dialog: Z('放大檢視照片') },
       ja: { close: '閉じる', prev: '前の写真', next: '次の写真', dialog: '写真を拡大表示' },
       en: { close: 'Close', prev: 'Previous photo', next: 'Next photo', dialog: 'Photo viewer' },
     }[lang];
@@ -50,7 +60,7 @@ const ICONS = {
       lbEl.querySelector('.lb-next').setAttribute('aria-label', L.next);
     }
     const wf = document.getElementById('workFilter');
-    if (wf) wf.setAttribute('aria-label', { zh: '依類型篩選作品', ja: 'ジャンルで作品を絞り込む', en: 'Filter work by genre' }[lang]);
+    if (wf) wf.setAttribute('aria-label', { zh: Z('依類型篩選作品'), ja: 'ジャンルで作品を絞り込む', en: 'Filter work by genre' }[lang]);
     document.querySelectorAll('[data-ph-zh]').forEach((el) => {
       el.placeholder = el.dataset[{ zh: 'phZh', ja: 'phJa', en: 'phEn' }[lang]] || el.dataset.phZh;
     });
@@ -496,10 +506,18 @@ const ICONS = {
   function compose() {
     const lang = root.dataset.lang;
     const name = f.name.value.trim();
-    const subject = ({ zh: '【拍攝詢問】', ja: '【撮影のご相談】', en: '[Filming inquiry] ' }[lang] || '【拍攝詢問】') + name;
+    const subject = ({ zh: Z('【拍攝詢問】'), ja: '【撮影のご相談】', en: '[Filming inquiry] ' }[lang] || '【拍攝詢問】') + name;
+    // 選填欄位（拍攝時間・地點・人數）有填才帶入信件
+    const extra = [
+      ['dates', { zh: Z('預計拍攝時間：'), ja: '撮影時期：', en: 'Shoot dates: ' }],
+      ['place', { zh: Z('拍攝地點：'), ja: '撮影場所：', en: 'Locations: ' }],
+      ['crew', { zh: Z('團隊人數：'), ja: 'チームの人数：', en: 'Crew size: ' }],
+    ].filter(([k]) => f[k] && f[k].value.trim())
+     .map(([k, label]) => (label[lang] || label.zh) + f[k].value.trim());
     const body = [
-      ({ zh: '姓名／公司：', ja: 'お名前／会社名：', en: 'Name / Company: ' }[lang] || '姓名／公司：') + name,
+      ({ zh: Z('姓名／公司：'), ja: 'お名前／会社名：', en: 'Name / Company: ' }[lang] || '姓名／公司：') + name,
       'Email：' + f.email.value.trim(),
+      ...extra,
       '',
       f.message.value.trim(),
     ].join('\n');
@@ -558,7 +576,7 @@ const ICONS = {
     btn.addEventListener('click', () => {
       const done = () => {
         const st = document.getElementById('copyStatus');
-        if (st) st.textContent = { zh: '已複製', ja: 'コピーしました', en: 'Copied' }[root.dataset.lang] || '已複製';
+        if (st) st.textContent = { zh: Z('已複製'), ja: 'コピーしました', en: 'Copied' }[root.dataset.lang] || '已複製';
         btn.classList.add('copied');
         setTimeout(() => btn.classList.remove('copied'), 2000);
       };

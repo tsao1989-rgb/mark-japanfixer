@@ -525,3 +525,47 @@ body { padding-top: var(--s7); }
 .faq-item h3 { font-family: var(--serif); font-weight: 700; font-size: 19px; line-height: 1.6; letter-spacing: .04em; color: var(--blue); text-wrap: balance; }
 .faq-item p { margin-top: var(--s2); color: var(--ink); font-weight: 400; font-size: 15px; line-height: 2.1; }
 html[data-lang="en"] .faq-item p { hyphens: manual; text-wrap: pretty; }
+
+/* ---------- process（合作流程） ---------- */
+#process { margin-top: 0; }
+.steps { list-style: none; max-width: 1100px; margin: var(--s6) auto 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); }
+.step { border-top: 1px solid rgba(30, 43, 87, .2); padding-top: var(--s3); }
+.step-no { display: block; font-family: var(--serif); font-weight: 900; font-size: var(--t-h3); line-height: 1; color: var(--blue); }
+.step h3 { margin-top: var(--s2); font-family: var(--serif); font-weight: 700; font-size: 19px; line-height: 1.6; letter-spacing: .04em; color: var(--blue); text-wrap: balance; }
+.step p { margin-top: var(--s2); color: var(--ink); font-weight: 400; font-size: 15px; line-height: 2.1; }
+html[data-lang="en"] .step p { hyphens: manual; text-wrap: pretty; }
+@media (max-width: 1000px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s5); } }
+@media (max-width: 640px) { .steps { grid-template-columns: 1fr; gap: var(--s4); margin-top: var(--s5); } }
+
+/* 表單：選填欄位的標示 */
+.form label .opt { font-family: var(--sans); font-weight: 400; font-size: 13px; color: var(--gray); }
+
+/* footer 連結 */
+.footer-links { margin-bottom: var(--s2); }
+.footer-links a { color: var(--blue); text-underline-offset: 4px; }
+
+/* ---------- guide（文章頁） ---------- */
+.g-header { display: flex; align-items: center; gap: var(--s3); padding: var(--s3) var(--side); }
+.g-header .logo { margin-right: auto; }
+.g-header .g-back { font-size: 14px; color: var(--ink); text-underline-offset: 4px; }
+.g-header .lang-switch { margin-left: 0; }
+.g-header .lang-switch a { padding: var(--s1) 6px; font-size: 13px; }
+.guide { max-width: 760px; margin: 0 auto; padding: var(--s5) var(--side) var(--s7); color: var(--ink); }
+.guide h1 { font-family: var(--serif); font-weight: 900; font-size: 40px; line-height: 1.35; letter-spacing: .02em; color: var(--blue); text-wrap: balance; }
+.guide .g-meta { margin-top: var(--s2); font-size: 13px; color: var(--gray); letter-spacing: .04em; }
+.guide .g-lead { margin-top: var(--s4); font-size: 17px; line-height: 2.1; }
+.guide h2 { margin-top: var(--s5); font-family: var(--serif); font-weight: 700; font-size: 26px; line-height: 1.5; color: var(--blue); text-wrap: balance; }
+.guide h3 { margin-top: var(--s4); font-family: var(--serif); font-weight: 700; font-size: 19px; line-height: 1.6; }
+.guide p, .guide li { margin-top: var(--s2); font-size: 16px; line-height: 2.1; }
+.guide ul, .guide ol { padding-left: 1.4em; }
+.guide a { color: var(--blue); text-underline-offset: 4px; }
+.guide .g-note { margin-top: var(--s4); padding: var(--s3); background: var(--warm); font-size: 14px; line-height: 1.9; }
+.guide .g-cta { margin-top: var(--s5); padding: var(--s4); background: var(--blue); color: var(--on-blue); }
+.guide .g-cta h2 { margin-top: 0; color: var(--on-blue); }
+.guide .g-cta a { color: var(--on-blue); font-weight: 700; }
+html[data-lang="en"] .guide p, html[data-lang="en"] .guide li { hyphens: manual; text-wrap: pretty; }
+@media (max-width: 640px) {
+  .guide h1 { font-size: 30px; }
+  .guide h2 { font-size: 22px; }
+  .g-header .g-back { display: none; }
+}
