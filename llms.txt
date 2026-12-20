@@ -47,6 +47,8 @@
 - 在日本找會說中文的 Fixer：委託前要知道的 6 件事（繁體中文）: https://tsao1989-rgb.github.io/mark-japanfixer/guide/hiring-a-fixer/
 - 在日本找会说中文的 Fixer：委托前要知道的 6 件事（简体中文）: https://tsao1989-rgb.github.io/mark-japanfixer/zh-hans/guide/hiring-a-fixer/
 
+- 2027 外國團隊來日本拍攝前要準備的 7 件事（櫻花季版）(Traditional Chinese; cherry blossom season 2027 checklist: bloom timing by region, road use permits, parks/temples/shops consent, drone rules, Film Commissions, interview etiquette, transport and lodging): https://tsao1989-rgb.github.io/mark-japanfixer/guide/japan-shooting-checklist-2027/
+
 ## FAQ
 - Is there a Chinese-speaking fixer in Japan? Yes: MARK has lived in Japan for 20 years and works in Chinese and Japanese, helping overseas crews with permits, interview access, interpreting and production coordination.
 - How are fees set? Each project is quoted individually by content, number of days, locations and arrangements needed.
@@ -61,4 +63,4 @@
 - Website (Japanese): https://tsao1989-rgb.github.io/mark-japanfixer/ja/
 - Website (English): https://tsao1989-rgb.github.io/mark-japanfixer/en/
 
-Last updated: 2026-12-16
+Last updated: 2026-12-21
