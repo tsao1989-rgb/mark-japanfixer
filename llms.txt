@@ -39,6 +39,7 @@
 4. Shoot to wrap: on set every day as interpreter and coordinator.
 
 ## Guides
+- 日本拍攝攻略（全部文章一覽，繁體中文 / index of all filming guides: permits, popular locations, drone rules, case studies）: https://tsao1989-rgb.github.io/mark-japanfixer/guide/
 - Filming in Japan as a foreign crew: which permits do you need? (English): https://tsao1989-rgb.github.io/mark-japanfixer/en/guide/filming-permits/
 - 外國團隊在日本拍攝，需要哪些許可？（繁體中文）: https://tsao1989-rgb.github.io/mark-japanfixer/guide/filming-permits/
 - 外国团队在日本拍摄，需要哪些许可？（简体中文）: https://tsao1989-rgb.github.io/mark-japanfixer/zh-hans/guide/filming-permits/

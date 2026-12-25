@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tsao1989-rgb.github.io/mark-japanfixer/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tsao1989-rgb.github.io/mark-japanfixer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsao1989-rgb.github.io/mark-japanfixer/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://tsao1989-rgb.github.io/mark-japanfixer/ja/"/>
@@ -37,8 +37,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tsao1989-rgb.github.io/mark-japanfixer/"/>
   </url>
   <url>
+    <loc>https://tsao1989-rgb.github.io/mark-japanfixer/guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tsao1989-rgb.github.io/mark-japanfixer/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tsao1989-rgb.github.io/mark-japanfixer/guide/"/>
+  </url>
+  <url>
     <loc>https://tsao1989-rgb.github.io/mark-japanfixer/guide/filming-permits/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tsao1989-rgb.github.io/mark-japanfixer/guide/filming-permits/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsao1989-rgb.github.io/mark-japanfixer/zh-hans/guide/filming-permits/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tsao1989-rgb.github.io/mark-japanfixer/en/guide/filming-permits/"/>
@@ -62,7 +68,7 @@
   </url>
   <url>
     <loc>https://tsao1989-rgb.github.io/mark-japanfixer/guide/hiring-a-fixer/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tsao1989-rgb.github.io/mark-japanfixer/guide/hiring-a-fixer/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsao1989-rgb.github.io/mark-japanfixer/zh-hans/guide/hiring-a-fixer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://tsao1989-rgb.github.io/mark-japanfixer/en/guide/hiring-a-fixer/"/>
@@ -86,7 +92,7 @@
   </url>
   <url>
     <loc>https://tsao1989-rgb.github.io/mark-japanfixer/guide/japan-shooting-checklist-2027/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://tsao1989-rgb.github.io/mark-japanfixer/guide/japan-shooting-checklist-2027/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tsao1989-rgb.github.io/mark-japanfixer/guide/japan-shooting-checklist-2027/"/>
   </url>
