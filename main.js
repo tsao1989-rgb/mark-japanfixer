@@ -34,7 +34,7 @@ const ICONS = {
 
   /* ---------- language ---------- */
   const TITLES = {
-    zh: 'MARK — 日本中文 Fixer｜Chinese-speaking Japan Fixer・日本在地製片協調',
+    zh: 'MARK — 日本中文 Fixer｜日本拍攝協調・外景協拍・中日口譯',
     ja: 'MARK — 中国語ができる日本のフィクサー｜海外メディア撮影コーディネーター',
     en: 'MARK — Chinese-speaking Japan Fixer | Production coordination in Japan',
   };
