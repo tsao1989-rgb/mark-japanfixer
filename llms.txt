@@ -60,7 +60,11 @@
 
 - 日本可以空拍嗎？2027 空拍機規定、申請流程與禁飛區全攻略 (Traditional Chinese; drone filming in Japan for foreign crews: 100g registration and Remote ID, MLIT specified flights and DIPS 2.0 applications 10 business days ahead, Small Unmanned Aircraft Prohibition Act ~1,000 m zones and 48-hour police notice, 2026 defense-facility zone expansion, park rules in Kyoto and Tokyo, insurance, 2027 cherry blossom timeline): https://tsao1989-rgb.github.io/mark-japanfixer/guide/japan-drone-filming/
 
+- 日本溫泉可以拍嗎？旅館、露天風呂拍攝許可與禁拍規定全攻略 (Traditional Chinese; filming at onsen and ryokan in Japan: no photography inside baths, 2023 photography offence, how to get ryokan consent and shoot baths before/after hours, fees, tattoo policies, Ginzan Onsen winter 2026-27 traffic restrictions, Nozawa Onsen Dosojin Fire Festival media application deadline 2027-01-07): https://tsao1989-rgb.github.io/mark-japanfixer/guide/japan-onsen-ryokan-filming/
+
 - 日本鄉下也能拍：新加坡 Mediacorp 節目在福井池田町的 6 天拍攝實錄 (Traditional Chinese; case study of MARK's work as local fixer for Mediacorp's outdoor travel program in Ikeda, Fukui, Sept 2026: 2-person crew, 6-day schedule with 2 days of scouting, location negotiation with landowners and craftspeople, transport, lodging and Chinese-Japanese interpreting): https://tsao1989-rgb.github.io/mark-japanfixer/guide/case-fukui-ikeda-camping/
+
+- 東京櫻花可以拍嗎？新宿御苑、目黒川、上野拍攝規定全攻略 (Traditional Chinese; filming cherry blossoms in Tokyo 2027: Shinjuku Gyoen refuses commercial filming and bans tripods for portrait shoots Mar 25-31 2027, Meguro River accepts no filming mid-March to mid-April, Meguro ward park fees and sakura blackout, Ueno and Inokashira metropolitan park rules and fees, Chidorigafuchi tripod ban, Kokyo Gaien and Kitanomaru applications 5 business days ahead, Tokyo bloom timing): https://tsao1989-rgb.github.io/mark-japanfixer/guide/tokyo-cherry-blossom-filming/
 
 ## FAQ
 - Is there a Chinese-speaking fixer in Japan? Yes: MARK has lived in Japan for 20 years and works in Chinese and Japanese, helping overseas crews with permits, interview access, interpreting and production coordination.
@@ -76,4 +80,4 @@
 - Website (Japanese): https://tsao1989-rgb.github.io/mark-japanfixer/ja/
 - Website (English): https://tsao1989-rgb.github.io/mark-japanfixer/en/
 
-Last updated: 2026-12-24
+Last updated: 2026-12-27
